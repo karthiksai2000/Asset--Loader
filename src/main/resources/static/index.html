@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Wallet Transactions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Digital Wallet Transactions</h1>
+
+        <div class="controls">
+            <button onclick="fetchAllTransactions()">List All Transactions</button>
+
+            <input type="number" id="transactionId" placeholder="Transaction ID">
+            <button onclick="fetchTransactionById()">Get Transaction by ID</button>
+
+            <input type="text" id="transactionType" placeholder="Type (credit/debit)">
+            <button onclick="fetchTransactionsByType()">Search by Type</button>
+
+            <input type="text" id="transactionCategory" placeholder="Category (groceries/bills)">
+            <button onclick="fetchTransactionsByCategory()">Filter by Category</button>
+        </div>
+
+        <div id="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
